@@ -1,0 +1,214 @@
+{
+ "umbral": 0.5,
+ "mejor_modelo": "Regresión Logística",
+ "n_train": 18092,
+ "n_test": 4523,
+ "comparativo": [
+  {
+   "Modelo": "Regresión Logística",
+   "Accuracy": 0.8917,
+   "Precision": 0.9672,
+   "Recall": 0.8982,
+   "F1": 0.9314,
+   "Recall clase 0": 0.862,
+   "F1 macro": 0.8369,
+   "ROC-AUC": 0.9485,
+   "PR-AUC": 0.9859,
+   "Tiempo entrenamiento (s)": 30.6811,
+   "Inferencia (ms/reseña)": 0.0005
+  },
+  {
+   "Modelo": "LightGBM",
+   "Accuracy": 0.893,
+   "Precision": 0.9595,
+   "Recall": 0.9077,
+   "F1": 0.9329,
+   "Recall clase 0": 0.8266,
+   "F1 macro": 0.8348,
+   "ROC-AUC": 0.9437,
+   "PR-AUC": 0.9853,
+   "Tiempo entrenamiento (s)": 831.3162,
+   "Inferencia (ms/reseña)": 0.0357
+  },
+  {
+   "Modelo": "Red Neuronal (MLP)",
+   "Accuracy": 0.8751,
+   "Precision": 0.8761,
+   "Recall": 0.987,
+   "F1": 0.9283,
+   "Recall clase 0": 0.3687,
+   "F1 macro": 0.7225,
+   "ROC-AUC": 0.9404,
+   "PR-AUC": 0.9841,
+   "Tiempo entrenamiento (s)": 26.2458,
+   "Inferencia (ms/reseña)": 0.1709
+  }
+ ],
+ "defaults_producto": {
+  "n_resenas_producto": 2.0,
+  "edad_media_producto": 42.0,
+  "pfc_medio_producto": 1.4045454545454545
+ },
+ "combos": [
+  [
+   "Initmates",
+   "Intimate",
+   "Intimates"
+  ],
+  [
+   "General",
+   "Dresses",
+   "Dresses"
+  ],
+  [
+   "General Petite",
+   "Bottoms",
+   "Pants"
+  ],
+  [
+   "General",
+   "Tops",
+   "Blouses"
+  ],
+  [
+   "General Petite",
+   "Tops",
+   "Knits"
+  ],
+  [
+   "General Petite",
+   "Dresses",
+   "Dresses"
+  ],
+  [
+   "General",
+   "Bottoms",
+   "Pants"
+  ],
+  [
+   "General",
+   "Jackets",
+   "Outerwear"
+  ],
+  [
+   "Initmates",
+   "Intimate",
+   "Lounge"
+  ],
+  [
+   "General",
+   "Tops",
+   "Sweaters"
+  ],
+  [
+   "General",
+   "Bottoms",
+   "Skirts"
+  ],
+  [
+   "General",
+   "Tops",
+   "Knits"
+  ],
+  [
+   "General",
+   "Tops",
+   "Fine gauge"
+  ],
+  [
+   "Initmates",
+   "Intimate",
+   "Sleep"
+  ],
+  [
+   "General Petite",
+   "Tops",
+   "Blouses"
+  ],
+  [
+   "General",
+   "Jackets",
+   "Jackets"
+  ],
+  [
+   "Initmates",
+   "Intimate",
+   "Swim"
+  ],
+  [
+   "General Petite",
+   "Bottoms",
+   "Skirts"
+  ],
+  [
+   "General",
+   "Trend",
+   "Trend"
+  ],
+  [
+   "General Petite",
+   "Tops",
+   "Fine gauge"
+  ],
+  [
+   "General Petite",
+   "Intimate",
+   "Lounge"
+  ],
+  [
+   "General",
+   "Bottoms",
+   "Jeans"
+  ],
+  [
+   "General Petite",
+   "Jackets",
+   "Jackets"
+  ],
+  [
+   "General Petite",
+   "Trend",
+   "Trend"
+  ],
+  [
+   "General Petite",
+   "Tops",
+   "Sweaters"
+  ],
+  [
+   "General Petite",
+   "Bottoms",
+   "Jeans"
+  ],
+  [
+   "Initmates",
+   "Intimate",
+   "Legwear"
+  ],
+  [
+   "General",
+   "Bottoms",
+   "Shorts"
+  ],
+  [
+   "Initmates",
+   "Intimate",
+   "Layering"
+  ],
+  [
+   "General Petite",
+   "Jackets",
+   "Outerwear"
+  ],
+  [
+   "General",
+   "Bottoms",
+   "Casual bottoms"
+  ],
+  [
+   "Initmates",
+   "Intimate",
+   "Chemises"
+  ]
+ ]
+}
