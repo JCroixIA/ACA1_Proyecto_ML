@@ -13,9 +13,9 @@ ART = Path("artefactos")
 st.set_page_config(page_title="Predictor de Recomendación de Producto", page_icon="🛍️", layout="wide")
 
 EJEMPLOS = {
-    "😍 Reseña positiva": ("Perfect fit!", "I love this dress. The fabric is soft, the fit is true to size and I got so many compliments. Highly recommend!"),
-    "😡 Reseña negativa": ("Disappointed", "The material feels cheap and the sizing is completely off. It looked nothing like the photos and I had to return it. Not worth the price."),
-    "😐 Reseña ambigua": ("Cute but", "The color is lovely but it runs a bit small and the fabric wrinkles easily. Might keep it, not sure yet."),
+    "😍 Reseña positiva": ("Queda Perfecto!", "Me encanta este vestido. La tela es suave, la talla es la correcta y recibí muchísimos cumplidos. ¡Lo recomiendo totalmente!"),
+    "😡 Reseña negativa": ("Decepcionada", "El material parece de mala calidad y las tallas no se ajustan en absoluto a la realidad. No se parecía en nada a las fotos y tuve que devolverlo. No vale lo que cuesta."),
+    "😐 Reseña ambigua": ("Es bonito, pero...", "El color es encantador, pero viene un poco pequeño y la tela se arruga con facilidad. Quizás me lo quede, aún no estoy segura"),
 }
 
 
